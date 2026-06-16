@@ -1,0 +1,26 @@
+[project]
+name = "ml-pipeline-hotel-bookings"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    # Data
+    "pandas>=3.0.3",
+    "numpy>=2.0",
+    # ML — models
+    "scikit-learn>=1.9.0",
+    "xgboost>=3.2.0",
+    "lightgbm>=4.6.0",
+    "category_encoders",
+    # Hyperparameter tuning
+    "optuna>=4.9.0",
+    # Explainability
+    "shap>=0.52.0",
+    # Visualisation
+    "matplotlib>=3.10.0",
+    "seaborn>=0.13.2",
+    # Model persistence
+    "joblib>=1.5.0",
+    "ipykernel>=7.3.0",
+    "pandas-stubs~=3.0.3",
+]
